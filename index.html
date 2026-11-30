@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#160f0a" />
+  <title>Hazel's House Coffee — Cozy Neighbourhood Coffee House</title>
+  <meta name="description" content="Hazel's House Coffee — a warm, cozy neighbourhood coffee house. Premium beans, expertly crafted cups, and an unhurried place to sip, relax and enjoy." />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="images/hero.webp" type="image/webp" media="(min-width: 601px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="images/hero-mobile.webp" type="image/webp" media="(max-width: 600px)" fetchpriority="high" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Prefetch the menu page so navigation + its transition fire instantly -->
+  <script type="speculationrules">
+  { "prefetch": [ { "source": "list", "urls": ["menu.html"] } ] }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAV (classic top bar — desktop) ============ -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="brand">
+      <span class="script">Hazel's</span>
+      <span class="sub">House Coffee</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+      <a href="menu.html" class="btn solid">View Menu</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============ NAV (cozy torn-paper menu — mobile) ============ -->
+  <button class="cozy-menu-btn" type="button" aria-label="Open menu"
+          aria-controls="cozySideMenu" aria-expanded="false" onclick="toggleCozyMenu()">
+    <span class="btn-icon" aria-hidden="true"></span>
+  </button>
+
+  <div class="cozy-backdrop" onclick="toggleCozyMenu()"></div>
+
+  <!-- The Side Menu -->
+  <nav id="cozySideMenu" class="cozy-side-menu" aria-label="Main menu">
+    <button class="close-btn" type="button" aria-label="Close menu" onclick="toggleCozyMenu()">✕</button>
+
+    <span class="cozy-brand">Hazel's<span class="sub">House Coffee</span></span>
+
+    <ul class="cozy-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Our Blends</a></li>
+      <li><a href="index.html#visit">Visit Us</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+
+    <!-- The Cinnamon Decor Image -->
+    <div class="cinnamon-image" aria-hidden="true"></div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero-blur" aria-hidden="true"></div>
+    <div class="hero-frame">
+      <picture>
+        <source media="(max-width: 600px)" srcset="images/hero-mobile.webp" type="image/webp" />
+        <source media="(max-width: 600px)" srcset="images/hero-mobile.jpg" type="image/jpeg" />
+        <source srcset="images/hero.webp" type="image/webp" />
+        <img class="hero-img" src="images/hero.jpg" fetchpriority="high"
+             alt="Hazel's House Coffee — a latte with heart latte art on a wooden counter. Sip, relax, enjoy." />
+      </picture>
+    </div>
+    <div class="hero-bar">
+      <div class="hero-cta">
+        <a href="menu.html" class="btn solid">Explore the Menu</a>
+        <a href="#visit" class="btn">Find Us</a>
+      </div>
+      <div class="hero-meta">
+        <span><strong>123 Example Street</strong></span>
+        <span>Open Daily · 8am – 11pm</span>
+        <a href="tel:+15550100000">+1 (555) 010-0000</a>
+      </div>
+    </div>
+    <div class="scroll-cue">
+      <span>Scroll</span>
+      <span class="line"></span>
+    </div>
+  </header>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">More than coffee</span>
+        <h2>An <em class="script-mark">Experience</em> crafted in every cup.</h2>
+        <p>At Hazel's House Coffee, every cup is crafted with passion, quality beans, and a love for the perfect brew. Pull up a chair, breathe out, and stay a while.</p>
+      </div>
+
+      <div class="experience-panel reveal d1">
+        <picture>
+          <!-- phones get a text-free crop: the poster's small print is unreadable at that size -->
+          <source media="(max-width: 600px)" srcset="images/menu-hero.webp" type="image/webp" />
+          <source media="(max-width: 600px)" srcset="images/menu-hero.jpg" type="image/jpeg" />
+          <source srcset="images/experience.webp" type="image/webp" />
+          <img src="images/experience.jpg" loading="lazy" alt="A latte with heart latte art on a wooden counter at Hazel's House Coffee" />
+        </picture>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar reveal d1">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 6c-7 6-7 12 0 18 7-6 7-12 0-18Z"/>
+            <path d="M14 26c0 8 4 14 10 16 6-2 10-8 10-16"/>
+          </svg>
+          <h3>Premium Beans</h3>
+          <p>Single-origin beans, sourced with care and roasted in small batches for a cup that tastes the way coffee should.</p>
+        </article>
+        <article class="pillar reveal d2">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 38c-9-6-15-12-15-20a8 8 0 0 1 15-3 8 8 0 0 1 15 3c0 8-6 14-15 20Z"/>
+          </svg>
+          <h3>Expertly Crafted</h3>
+          <p>Our baristas treat every pour as a small ritual — measured, mindful, and finished with a little latte art.</p>
+        </article>
+        <article class="pillar reveal d3">
+          <svg class="ico" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M10 24v10h28V24"/>
+            <path d="M10 24a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5"/>
+            <path d="M14 19v-4a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v4"/>
+            <path d="M14 34v4M34 34v4"/>
+          </svg>
+          <h3>Cozy Ambience</h3>
+          <p>Soft light, deep leather seating, and a calm that invites you to slow down — alone or in good company.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE MENU TEASER ============ -->
+  <section class="menu-teaser">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">House favourites</span>
+        <h2>A taste of what's brewing</h2>
+        <p>A small glimpse of the menu — signatures our regulars keep coming back for.</p>
+      </div>
+
+      <div class="teaser-grid">
+        <article class="dish reveal d1">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80" alt="Hazel's signature flat white" loading="lazy" /></div>
+          <div class="body">
+            <div class="row"><h3>Hazel's Flat White</h3><span class="price">$4.50</span></div>
+            <p>Velvety double ristretto folded into silky micro-foam — our quiet classic.</p>
+          </div>
+        </article>
+        <article class="dish reveal d2">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=800&q=80" alt="Spiced honey cardamom latte" loading="lazy" /></div>
+          <div class="body">
+            <div class="row"><h3>Honey Cardamom Latte</h3><span class="price">$5.50</span></div>
+            <p>Warm cardamom and local honey wrapped around a slow-pulled espresso.</p>
+          </div>
+        </article>
+        <article class="dish reveal d3">
+          <div class="photo"><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=80" alt="Pistachio butter croissant" loading="lazy" /></div>
+          <div class="body">
+            <div class="row"><h3>Pistachio Croissant</h3><span class="price">$4.00</span></div>
+            <p>Buttery, hand-laminated layers filled with smooth pistachio cream.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="teaser-foot reveal">
+        <a href="menu.html" class="btn solid">See the Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AMBIENCE PARALLAX ============ -->
+  <section class="ambience">
+    <div class="ambience-bg" id="ambienceBg"></div>
+    <div class="wrap">
+      <div class="ambience-card">
+        <span class="eyebrow reveal">The space</span>
+        <h2 class="reveal d1">A corner of calm in <em class="script-mark">the city</em>.</h2>
+        <p class="reveal d2">Sink into worn leather, let the espresso machine hum in the background, and watch the city drift by. Hazel's is built for long conversations and longer afternoons.</p>
+        <div class="ambience-stats reveal d3">
+          <div class="stat"><div class="n">12</div><div class="l">Signature Brews</div></div>
+          <div class="stat"><div class="n">8am</div><div class="l">Opens Daily</div></div>
+          <div class="stat"><div class="n">∞</div><div class="l">Refills of Calm</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT / MAP ============ -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="visit-grid">
+        <div class="visit-info">
+          <div class="section-head reveal" style="margin-bottom:0">
+            <span class="eyebrow">Visit us</span>
+            <h2>Come find your seat</h2>
+            <p>We're tucked away on Example Street — easy to reach, hard to leave.</p>
+          </div>
+          <div class="info-list reveal d1">
+            <div class="info-row">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-7-6.6-7-12a7 7 0 0 1 14 0c0 5.4-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <div><div class="lbl">Location</div><div class="val">123 Example Street<br/><span>Your City, Your Country</span></div></div>
+            </div>
+            <div class="info-row">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              <div><div class="lbl">Call to reserve</div><div class="val"><a href="tel:+15550100000">+1 (555) 010-0000</a><br/><span>Reservations &amp; large groups welcome</span></div></div>
+            </div>
+            <div class="info-row">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+              <div><div class="lbl">Email</div><div class="val"><a href="mailto:hello@example.com">hello@example.com</a><br/><span>We reply within a day, espresso in hand</span></div></div>
+            </div>
+            <div class="info-row">
+              <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div><div class="lbl">Hours</div><div class="val">Open daily · 8:00am – 11:00pm<br/><span>Last orders at 10:30pm</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-frame reveal d1">
+          <div class="map-tag">Your Location</div>
+          <iframe
+            title="Map to Hazel's House Coffee"
+            src="https://www.google.com/maps?q=Main+Street&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal" style="text-align:center;margin:0 auto 3rem;max-width:560px">
+        <span class="eyebrow" style="justify-content:center">Say hello</span>
+        <h2>Reach out to Hazel's</h2>
+        <p style="margin-inline:auto">Questions, reservations, or just a craving for conversation — drop us a line.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal d1" onsubmit="return false;">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" type="text" autocomplete="name" placeholder="e.g. Jane Doe" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="topic">I'm reaching out about</label>
+            <select id="topic">
+              <option>A table reservation</option>
+              <option>A private event or catering</option>
+              <option>Feedback on my visit</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">Message</label>
+            <textarea id="msg" placeholder="Tell us a little about it…"></textarea>
+          </div>
+          <button type="submit" class="btn solid btn-send">Send Message</button>
+          <p class="form-note">This is a placeholder form for demonstration — messages are not yet delivered.</p>
+        </form>
+
+        <aside class="contact-side reveal d2">
+          <span class="eyebrow">Opening hours</span>
+          <div style="margin-top:1.4rem">
+            <div class="hours-line"><span>Monday – Thursday</span><span>8:00am – 11:00pm</span></div>
+            <div class="hours-line"><span>Friday</span><span>8:00am – 11:30pm</span></div>
+            <div class="hours-line"><span>Saturday – Sunday</span><span>8:00am – 11:30pm</span></div>
+          </div>
+          <p class="footer-blurb" style="margin-top:1.6rem">Walk-ins are always welcome. For groups of six or more, a quick call ahead helps us save you the cosiest corner.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 4h-2a4 4 0 0 0-4 4v3H6v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1h2Z"/></svg></a>
+            <a href="tel:+15550100000" aria-label="Call us"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand">
+            <span class="script">Hazel's</span>
+            <span class="sub">House Coffee</span>
+          </a>
+          <p class="footer-blurb">More than coffee — it's an experience. Brewed with passion in the heart of the neighbourhood.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="#visit">Visit Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Find us</h4>
+          <p>123 Example Street<br/>Your City, Your Country</p>
+          <p><a href="tel:+15550100000">+1 (555) 010-0000</a></p>
+          <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Hazel's House Coffee. All rights reserved.</span>
+        <span class="script-mark">Sip, relax, enjoy.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#160f0a" />
+  <title>Menu — Hazel's House Coffee</title>
+  <meta name="description" content="The menu at Hazel's House Coffee — espresso classics, signature lattes, cold brews, and freshly baked pastries. A placeholder menu for our cozy neighbourhood coffee house." />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Prefetch the home page so navigation + its transition fire instantly -->
+  <script type="speculationrules">
+  { "prefetch": [ { "source": "list", "urls": ["index.html"] } ] }
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAV (classic top bar — desktop) ============ -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="brand">
+      <span class="script">Hazel's</span>
+      <span class="sub">House Coffee</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="index.html#visit">Visit</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="index.html#visit" class="btn solid">Find Us</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ============ NAV (cozy torn-paper menu — mobile) ============ -->
+  <button class="cozy-menu-btn" type="button" aria-label="Open menu"
+          aria-controls="cozySideMenu" aria-expanded="false" onclick="toggleCozyMenu()">
+    <span class="btn-icon" aria-hidden="true"></span>
+  </button>
+
+  <div class="cozy-backdrop" onclick="toggleCozyMenu()"></div>
+
+  <!-- The Side Menu -->
+  <nav id="cozySideMenu" class="cozy-side-menu" aria-label="Main menu">
+    <button class="close-btn" type="button" aria-label="Close menu" onclick="toggleCozyMenu()">✕</button>
+
+    <span class="cozy-brand">Hazel's<span class="sub">House Coffee</span></span>
+
+    <ul class="cozy-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Our Blends</a></li>
+      <li><a href="index.html#visit">Visit Us</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+
+    <!-- The Cinnamon Decor Image -->
+    <div class="cinnamon-image" aria-hidden="true"></div>
+  </nav>
+
+  <!-- ============ PAGE HERO ============ -->
+  <header class="page-hero">
+    <div class="ph-bg"></div>
+    <div class="wrap">
+      <span class="eyebrow reveal">Brewed with love</span>
+      <h1 class="reveal d1">Our <span class="script-mark">Menu</span></h1>
+      <p class="reveal d2">A placeholder menu, poured with the same care as everything we serve. Prices in USD.</p>
+    </div>
+  </header>
+
+  <!-- ============ MENU ============ -->
+  <main class="menu-section">
+    <!-- quick category jump (sticky on phones) -->
+    <nav class="menu-jump" aria-label="Menu categories">
+      <a href="#espresso">Espresso</a>
+      <a href="#lattes">Lattes</a>
+      <a href="#cold">Cold</a>
+      <a href="#pastries">Pastries</a>
+    </nav>
+    <div class="wrap">
+
+      <!-- ESPRESSO -->
+      <section class="menu-cat" id="espresso">
+        <div class="menu-cat-head reveal">
+          <h2>Espresso Classics</h2>
+          <span class="rule"></span>
+          <span class="kcal">Hot · Served all day</span>
+        </div>
+        <div class="menu-items">
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=300&q=80" alt="Espresso" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Espresso</h3><span class="dots"></span><span class="price">2.25</span></div>
+              <p>A clean, concentrated double shot with a deep crema. The heart of everything we make.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=300&q=80" alt="Flat white" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Hazel's Flat White</h3><span class="dots"></span><span class="price">4.50</span></div>
+              <p>Double ristretto and silky steamed milk in perfect balance.<span class="tag" style="display:block;width:fit-content">House signature</span></p>
+            </div>
+          </article>
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=300&q=80" alt="Cappuccino" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Cappuccino</h3><span class="dots"></span><span class="price">4.00</span></div>
+              <p>Equal parts espresso, steamed milk, and airy foam, dusted with cocoa.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=300&q=80" alt="Café latte" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Café Latte</h3><span class="dots"></span><span class="price">4.25</span></div>
+              <p>Smooth and mellow — a generous pour of milk over a soft espresso base.</p>
+            </div>
+          </article>
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?auto=format&fit=crop&w=300&q=80" alt="Americano" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Americano</h3><span class="dots"></span><span class="price">3.00</span></div>
+              <p>Espresso lengthened with hot water for a long, easy-drinking cup.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=300&q=80" alt="Cortado" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Cortado</h3><span class="dots"></span><span class="price">3.75</span></div>
+              <p>Equal espresso and warm milk — small, bold, and beautifully smooth.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SIGNATURE LATTES -->
+      <section class="menu-cat" id="lattes">
+        <div class="menu-cat-head reveal">
+          <h2>Signature Lattes</h2>
+          <span class="rule"></span>
+          <span class="kcal">Hot or iced</span>
+        </div>
+        <div class="menu-items">
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=300&q=80" alt="Honey cardamom latte" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Honey Cardamom Latte</h3><span class="dots"></span><span class="price">5.50</span></div>
+              <p>Local honey and freshly ground cardamom — a warm nod to the region.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?auto=format&fit=crop&w=300&q=80" alt="Pistachio rose latte" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Pistachio Rose Latte</h3><span class="dots"></span><span class="price">6.00</span></div>
+              <p>Nutty pistachio and a whisper of rose over velvety steamed milk.</p>
+            </div>
+          </article>
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300&q=80" alt="Spiced mocha" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Spiced Dark Mocha</h3><span class="dots"></span><span class="price">5.75</span></div>
+              <p>Dark chocolate, espresso, and a hint of cinnamon, finished with cream.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1561043433-aaf687c4cf04?auto=format&fit=crop&w=300&q=80" alt="Vanilla saffron latte" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Vanilla Saffron Latte</h3><span class="dots"></span><span class="price">6.25</span></div>
+              <p>Madagascan vanilla and threads of saffron — golden, fragrant, indulgent.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- COLD & BREW -->
+      <section class="menu-cat" id="cold">
+        <div class="menu-cat-head reveal">
+          <h2>Cold &amp; Brewed</h2>
+          <span class="rule"></span>
+          <span class="kcal">Served over ice</span>
+        </div>
+        <div class="menu-items">
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=300&q=80" alt="Cold brew" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>18-Hour Cold Brew</h3><span class="dots"></span><span class="price">4.75</span></div>
+              <p>Steeped slow and cold for a naturally sweet, low-acidity cup.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=300&q=80" alt="Iced latte" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Iced Vanilla Latte</h3><span class="dots"></span><span class="price">5.25</span></div>
+              <p>Chilled espresso, cold milk, and vanilla over a glass full of ice.</p>
+            </div>
+          </article>
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=300&q=80" alt="Iced matcha" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Iced Ceremonial Matcha</h3><span class="dots"></span><span class="price">5.75</span></div>
+              <p>Stone-ground matcha whisked smooth over chilled milk. Gentle, earthy and bright.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=300&q=80" alt="Affogato" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Affogato</h3><span class="dots"></span><span class="price">5.00</span></div>
+              <p>A scoop of vanilla gelato drowned in a hot shot of espresso.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PASTRIES -->
+      <section class="menu-cat" id="pastries">
+        <div class="menu-cat-head reveal">
+          <h2>Pastries &amp; Bakes</h2>
+          <span class="rule"></span>
+          <span class="kcal">Baked fresh each morning</span>
+        </div>
+        <div class="menu-items">
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=300&q=80" alt="Pistachio croissant" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Pistachio Croissant</h3><span class="dots"></span><span class="price">4.00</span></div>
+              <p>Hand-laminated, buttery layers filled with smooth pistachio cream.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=300&q=80" alt="Sourdough banana bread" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Date &amp; Walnut Loaf</h3><span class="dots"></span><span class="price">3.50</span></div>
+              <p>Moist, lightly spiced and studded with medjool dates and toasted walnuts.</p>
+            </div>
+          </article>
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=300&q=80" alt="Cinnamon roll" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Cardamom Cinnamon Roll</h3><span class="dots"></span><span class="price">3.75</span></div>
+              <p>Soft, swirled and glazed, with cardamom warming every layer.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=300&q=80" alt="Almond croissant" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Almond Croissant</h3><span class="dots"></span><span class="price">3.75</span></div>
+              <p>Twice-baked and generously filled with frangipane, dusted in sugar.</p>
+            </div>
+          </article>
+          <article class="m-item reveal">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=300&q=80" alt="Chocolate cake slice" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Dark Chocolate Torte</h3><span class="dots"></span><span class="price">4.75</span></div>
+              <p>Dense, fudgy and barely sweet — made for sharing, rarely shared.</p>
+            </div>
+          </article>
+          <article class="m-item reveal d1">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=300&q=80" alt="Cheesecake" loading="lazy" /></div>
+            <div class="info">
+              <div class="top"><h3>Vanilla Bean Cheesecake</h3><span class="dots"></span><span class="price">5.00</span></div>
+              <p>Creamy baked cheesecake on a buttery biscuit base.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <div class="menu-cta reveal">
+        <h2>Hungry yet?</h2>
+        <p>Pull up a chair at Hazel's — your table is waiting.</p>
+        <a href="index.html#visit" class="btn solid">Plan Your Visit</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand">
+            <span class="script">Hazel's</span>
+            <span class="sub">House Coffee</span>
+          </a>
+          <p class="footer-blurb">More than coffee — it's an experience. Brewed with passion in the heart of the neighbourhood.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="index.html#visit">Visit Us</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Find us</h4>
+          <p>123 Example Street<br/>Your City, Your Country</p>
+          <p><a href="tel:+15550100000">+1 (555) 010-0000</a></p>
+          <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Hazel's House Coffee. All rights reserved.</span>
+        <span class="script-mark">Sip, relax, enjoy.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
